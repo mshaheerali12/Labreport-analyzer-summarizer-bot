@@ -1,0 +1,136 @@
+:root {
+    --bg-main: #f3f5f7;
+    --card-bg: #ffffff;
+    --accent: #4b5563;
+    --accent-soft: #e5e7eb;
+    --text-main: #111827;
+    --text-muted: #6b7280;
+    --border-light: #e5e7eb;
+    --radius-lg: 14px;
+    --radius-md: 10px;
+    --shadow-soft: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background: var(--bg-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: var(--text-main);
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+.container {
+    background: var(--card-bg);
+    width: 90%;
+    max-width: 900px;   /* 👈 desktop width */
+    padding: 32px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+}
+/* ===============================
+   HEADING
+================================ */
+h2 {
+    text-align: center;
+    margin-bottom: 22px;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* ===============================
+   FILE INPUT
+================================ */
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px dashed var(--border-light);
+    border-radius: var(--radius-md);
+    background: #fafafa;
+    cursor: pointer;
+    margin-bottom: 18px;
+}
+
+/* ===============================
+   BUTTON
+================================ */
+button {
+    width: 100%;
+    padding: 13px;
+    background: #374151;
+    color: #ffffff;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #1f2937;
+}
+
+/* ===============================
+   LOADING TEXT
+================================ */
+.loading {
+    text-align: center;
+    margin-top: 12px;
+    color: var(--text-muted);
+    font-size: 14px;
+    display: none;
+}
+
+/* ===============================
+   RESULT AREA
+================================ */
+textarea {
+    width: 100%;
+    height: 420px;        /* 👈 bigger for reports */
+    margin-top: 18px;
+    resize: vertical;     /* allow manual resize */
+    padding: 16px;
+    font-size: 15px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    background: #fafafa;
+    color: var(--text-main);
+
+    white-space: pre-wrap;
+    line-height: 1.7;
+}
+
+/* ===============================
+   SCROLLBAR (SUBTLE)
+================================ */
+textarea::-webkit-scrollbar {
+    width: 6px;
+}
+
+textarea::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-track {
+    background: transparent;
+}
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1100px;
+    }
+
+    textarea {
+        height: 520px;
+    }
+}
